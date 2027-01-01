@@ -11,13 +11,13 @@ Download the latest portable ZIP and update manifests from the [Releases](../../
 ## Current state
 
 - Latest downloadable portable build: **2.11.6** (see Releases page).
-- **2.14.0 source** is merged in wicked-imgui-app: button lab (24 styles,
+- **2.15.0 source** is merged in wicked-imgui-app: animations/VFX lab (20 VFX presets, 12 choreographies, 12 theme packs, 8 widget packs, motion audit/fix, reduced-motion), button lab (24 styles,
   10 packs, audit/fix), 44 loader styles, 16 login styles + multi-page
   login flows, 12 single-player trainer presets, redeem/HWID licensing
   pages (219 templates total), declarative plugins, keyless APIs, and a
-  conversational offline AI assistant (23 tools: `/buttons pack-social`,
+  conversational offline AI assistant (24 tools: `/vfx`, `/themepack`, `/buttons pack-social`,
   `/buttons audit`, `/login flow`, `/trainer trainer-story`, `/redeem`).
-- 2.14.0 is **not** a downloadable release yet. It becomes one only after the
+- 2.15.0 is **not** a downloadable release yet. It becomes one only after the
   Windows portable ZIP is built, size/SHA-256/SHA-512 are recorded, the signed
   update feed is regenerated, and the assets are attached here. Do not point
-  download links at 2.14.0 before those assets exist.
+  download links at 2.15.0 before those assets exist.
