@@ -1,4 +1,4 @@
-# Wicked Imgui releases
+# Wicked-Builder releases
 
 Public release artifacts and update feeds for Wicked Imgui Maker.
 
@@ -7,3 +7,14 @@ Public release artifacts and update feeds for Wicked Imgui Maker.
 - Rebuilt app source, build pipeline, and signing docs: https://github.com/Tone730/wicked-imgui-app
 
 Download the latest portable ZIP and update manifests from the [Releases](../../releases) page.
+
+## Current state
+
+- Latest downloadable portable build: **2.11.6** (see Releases page).
+- **2.12.0 source** is merged in wicked-imgui-app: twenty new visual loader
+  styles (162 templates total) and offline AI `loaderStyle` + `capabilities`
+  tools (`/loader terminal-boot`, `/caps`, `/share`, `/export-check`).
+- 2.12.0 is **not** a downloadable release yet. It becomes one only after the
+  Windows portable ZIP is built, size/SHA-256/SHA-512 are recorded, the signed
+  update feed is regenerated, and the assets are attached here. Do not point
+  download links at 2.12.0 before those assets exist.
